@@ -12,7 +12,7 @@
 
 <header class="site-header">
   <div class="container nav-wrap">
-    <a class="brand" href="index.html" aria-label="Simply Office Startseite">
+    <a class="brand" href="index.html">
       <strong>SIMPLY OFFICE</strong>
       <span>VIRTUELLE ASSISTENZ</span>
     </a>
@@ -51,26 +51,25 @@
 
       <p>
         <strong>Standort</strong><br>
-        Märkischer Kreis<br>
+        Altena · Märkischer Kreis<br>
         <span class="small">Zusammenarbeit digital und ortsunabhängig</span>
       </p>
 
       <p>
         <strong>Unverbindliche Anfrage</strong><br>
-        Gerne bespreche ich mit Ihnen, wie ich Sie im Arbeitsalltag unterstützen kann.
+        Gerne bespreche ich mit Ihnen, wie ich Sie in Ihrem Arbeitsalltag unterstützen kann.
       </p>
     </div>
 
     <div>
       <h2>Nachricht senden</h2>
-      <p class="small">Nutzen Sie das folgende Kontaktformular, um mir Ihre Anfrage direkt zu senden.</p>
+      <p class="small">Senden Sie mir Ihre Anfrage direkt über das Kontaktformular.</p>
 
-      <form action="https://formsubmit.co/simply_office@web.de" method="POST">
+      <form action="https://formspree.io/f/xbgyjnyp" method="POST">
 
         <input type="hidden" name="_subject" value="Neue Kundenanfrage | Simply Office">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="true">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
 
         <div>
           <label for="name">Ihr Name</label>
@@ -79,7 +78,7 @@
 
         <div>
           <label for="company">Unternehmen (optional)</label>
-          <input id="company" name="Unternehmen" autocomplete="organization" placeholder="Ihr Unternehmen">
+          <input id="company" name="unternehmen" autocomplete="organization" placeholder="Ihr Unternehmen">
         </div>
 
         <div>
@@ -88,17 +87,17 @@
         </div>
 
         <div>
-          <label for="subject">Worum geht es?</label>
-          <input id="subject" name="Betreff" placeholder="Betreff Ihrer Anfrage" required>
+          <label for="subject">Betreff</label>
+          <input id="subject" name="betreff" placeholder="Worum geht es?" required>
         </div>
 
         <div>
           <label for="message">Ihre Nachricht</label>
-          <textarea id="message" name="Nachricht" placeholder="Wie kann ich Sie unterstützen?" required></textarea>
+          <textarea id="message" name="message" placeholder="Wie kann ich Sie unterstützen?" required></textarea>
         </div>
 
         <label style="font-weight:500">
-          <input type="checkbox" required style="width:auto;margin-right:8px">
+          <input type="checkbox" name="datenschutz" value="bestaetigt" required style="width:auto;margin-right:8px">
           Ich habe die <a href="datenschutz.html" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a> zur Kenntnis genommen.
         </label>
 
