@@ -548,3 +548,5 @@ input:focus, textarea:focus {
   .site-header .brand-text strong { font-size:18px; }
   .menu-toggle { padding:7px; }
 }
+
+.draft-banner{background:#f7f4ef;color:#243447;text-align:center;padding:10px 16px;font-size:.85rem;border-bottom:1px solid #b58b67}.team-section{background:#243447;color:#fff}.team-section h2,.team-section .section-head p{color:#fff}.team-section .eyebrow{color:#e1bb98}.team-card{text-align:center}.team-card h3,.team-card p{color:#243447}.initials{display:grid;place-items:center;width:88px;height:88px;border:2px solid #b58b67;border-radius:50%;margin:0 auto 16px;color:#243447;font:32px Georgia;background:#f7f4ef}.team-section .actions{justify-content:center;margin-top:24px}.team-section .btn-secondary{background:#fff;color:#243447}
